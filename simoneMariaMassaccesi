@@ -1,0 +1,351 @@
+import React, { useState } from ‘react’;
+import { CheckCircle2, Code2, Gamepad2, Palette, Github, Linkedin, Mail, Target, Cpu, TestTube2, Sparkles, Circle, Triangle, Square } from ‘lucide-react’;
+
+const LandingPage = () => {
+const [hoveredCard, setHoveredCard] = useState(null);
+
+return (
+<div className="min-h-screen bg-[#faf7f2] relative overflow-hidden">
+{/* Floating Geometric Shapes - Kandinsky Style */}
+<div className="fixed inset-0 pointer-events-none overflow-hidden">
+<div className="absolute top-20 left-10 w-32 h-32 border-4 border-red-600 rotate-45 opacity-20"></div>
+<Circle className="absolute top-40 right-20 w-24 h-24 text-blue-600 opacity-10" strokeWidth={3} />
+<div className="absolute bottom-32 left-1/4 w-16 h-16 bg-yellow-400 rounded-full opacity-30"></div>
+<Triangle className="absolute bottom-20 right-1/3 w-20 h-20 text-red-600 opacity-15" strokeWidth={2} />
+</div>
+
+```
+  {/* Hero Section - Mondrian Grid */}
+  <section className="relative min-h-screen flex items-center justify-center p-4 md:p-8">
+    <div className="max-w-7xl w-full">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-0 border-4 border-black">
+        {/* Left Column - Title */}
+        <div className="md:col-span-8 bg-white p-8 md:p-16 border-b-4 md:border-b-0 md:border-r-4 border-black relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-24 h-24 bg-red-600 opacity-10 rotate-12"></div>
+          <div className="absolute bottom-10 left-10 w-16 h-16 border-4 border-blue-600 rotate-45 opacity-20"></div>
+          
+          <h1 className="text-4xl md:text-7xl font-black leading-tight mb-6">
+            <span className="block text-black">QUALITY</span>
+            <span className="block text-red-600">MEETS</span>
+            <span className="block text-blue-600">CREATIVITY</span>
+          </h1>
+          
+          <p className="text-xl md:text-2xl text-gray-700 mb-8 max-w-2xl font-light">
+            Team Lead QA Engineer × AI Game Creator × Digital Artist
+          </p>
+          
+          <div className="flex flex-wrap gap-4">
+            <button className="px-8 py-4 bg-black text-white font-bold hover:bg-red-600 transition-all duration-300 border-2 border-black hover:scale-105">
+              VIEW PROJECTS
+            </button>
+            <button className="px-8 py-4 bg-yellow-400 text-black font-bold hover:bg-blue-600 hover:text-white transition-all duration-300 border-2 border-black hover:scale-105">
+              CONTACT
+            </button>
+          </div>
+        </div>
+
+        {/* Right Column - Geometric Accent */}
+        <div className="md:col-span-4 bg-red-600 p-8 md:p-12 flex items-center justify-center relative">
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="w-32 h-32 border-8 border-white rotate-45 opacity-30"></div>
+            <Circle className="absolute w-40 h-40 text-yellow-400 opacity-40" strokeWidth={6} />
+          </div>
+          <div className="text-center z-10">
+            <Target className="w-16 h-16 text-white mx-auto mb-4" />
+            <p className="text-white font-bold text-lg">PRECISION</p>
+            <p className="text-white font-bold text-lg">INNOVATION</p>
+            <p className="text-white font-bold text-lg">AESTHETICS</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* QA Section - Il Rigore */}
+  <section className="py-20 px-4 md:px-8 bg-white relative">
+    <div className="absolute top-0 left-0 w-full h-2 bg-black"></div>
+    
+    <div className="max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
+        {/* Title Block */}
+        <div className="md:col-span-3 bg-blue-600 p-12 border-4 border-black mb-8">
+          <h2 className="text-4xl md:text-6xl font-black text-white flex items-center gap-4">
+            <CheckCircle2 className="w-12 h-12" />
+            QA LEADERSHIP
+          </h2>
+          <p className="text-white text-xl mt-4 font-light">Il rigore incontra la metodologia</p>
+        </div>
+
+        {/* QA Cards - Clean Mondrian Grid */}
+        <div 
+          className="bg-white border-4 border-black p-8 hover:bg-gray-50 transition-all duration-300 cursor-pointer"
+          onMouseEnter={() => setHoveredCard('qa1')}
+          onMouseLeave={() => setHoveredCard(null)}
+        >
+          <div className={`transition-all duration-500 ${hoveredCard === 'qa1' ? 'rotate-12' : ''}`}>
+            <TestTube2 className="w-12 h-12 text-red-600 mb-4" />
+          </div>
+          <h3 className="text-2xl font-black mb-4">TEST STRATEGY</h3>
+          <ul className="space-y-2 text-gray-700">
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-red-600 mt-2 flex-shrink-0"></span>
+              <span>Test Planning & Execution</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-red-600 mt-2 flex-shrink-0"></span>
+              <span>Risk-Based Testing</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-red-600 mt-2 flex-shrink-0"></span>
+              <span>Continuous Quality</span>
+            </li>
+          </ul>
+        </div>
+
+        <div 
+          className="bg-white border-4 border-black border-t-0 md:border-t-4 md:border-l-0 p-8 hover:bg-gray-50 transition-all duration-300 cursor-pointer"
+          onMouseEnter={() => setHoveredCard('qa2')}
+          onMouseLeave={() => setHoveredCard(null)}
+        >
+          <div className={`transition-all duration-500 ${hoveredCard === 'qa2' ? 'rotate-12' : ''}`}>
+            <Code2 className="w-12 h-12 text-blue-600 mb-4" />
+          </div>
+          <h3 className="text-2xl font-black mb-4">AUTOMATION</h3>
+          <ul className="space-y-2 text-gray-700">
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-blue-600 mt-2 flex-shrink-0"></span>
+              <span>Selenium & Cypress</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-blue-600 mt-2 flex-shrink-0"></span>
+              <span>API Testing (REST/GraphQL)</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-blue-600 mt-2 flex-shrink-0"></span>
+              <span>CI/CD Integration</span>
+            </li>
+          </ul>
+        </div>
+
+        <div 
+          className="bg-yellow-400 border-4 border-black border-t-0 md:border-t-4 md:border-l-0 p-8 hover:bg-yellow-300 transition-all duration-300 cursor-pointer relative overflow-hidden"
+          onMouseEnter={() => setHoveredCard('qa3')}
+          onMouseLeave={() => setHoveredCard(null)}
+        >
+          <div className="absolute top-4 right-4 w-16 h-16 border-4 border-black opacity-20 rotate-45"></div>
+          <div className={`transition-all duration-500 ${hoveredCard === 'qa3' ? 'rotate-12' : ''}`}>
+            <Target className="w-12 h-12 text-black mb-4" />
+          </div>
+          <h3 className="text-2xl font-black mb-4">TEAM LEADERSHIP</h3>
+          <ul className="space-y-2 text-gray-900">
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-black mt-2 flex-shrink-0"></span>
+              <span>Agile/Scrum Methodologies</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-black mt-2 flex-shrink-0"></span>
+              <span>Mentoring & Training</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="w-2 h-2 bg-black mt-2 flex-shrink-0"></span>
+              <span>Process Optimization</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* AI Games Section - La Sperimentazione */}
+  <section className="py-20 px-4 md:px-8 bg-[#faf7f2] relative overflow-hidden">
+    <div className="absolute top-20 right-10 w-40 h-40 border-8 border-red-600 rotate-12 opacity-10"></div>
+    <Circle className="absolute bottom-20 left-10 w-64 h-64 text-blue-600 opacity-5" strokeWidth={4} />
+    
+    <div className="max-w-7xl mx-auto">
+      <div className="bg-black border-8 border-black p-12 mb-12 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-32 h-32 bg-yellow-400 opacity-30 rotate-45"></div>
+        <Circle className="absolute bottom-0 left-20 w-40 h-40 text-red-600 opacity-20" strokeWidth={6} />
+        <h2 className="text-4xl md:text-6xl font-black text-white flex items-center gap-4 relative z-10">
+          <Gamepad2 className="w-12 h-12" />
+          AI GAMES LAB
+        </h2>
+        <p className="text-white text-xl mt-4 font-light relative z-10">Dove l'algoritmo incontra il gameplay</p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {[
+          {
+            title: "NEURAL DUNGEON",
+            desc: "Roguelike con generazione procedurale AI-driven. Machine learning per bilanciamento dinamico della difficoltà.",
+            color: "red",
+            icon: <Cpu className="w-10 h-10" />
+          },
+          {
+            title: "PIXEL PROPHECY",
+            desc: "Puzzle game con IA predittiva. Sistema di narrative generativa basato su GPT per enigmi personalizzati.",
+            color: "blue",
+            icon: <Sparkles className="w-10 h-10" />
+          },
+          {
+            title: "SYNTH GARDEN",
+            desc: "Esperienza rilassante dove piante virtuali evolvono con algoritmi genetici e musica generativa.",
+            color: "yellow",
+            icon: <Gamepad2 className="w-10 h-10" />
+          },
+          {
+            title: "QUANTUM CHESS",
+            desc: "Scacchi quantistici dove le mosse esistono in sovrapposizione finché non vengono osservate. Neural network come avversario.",
+            color: "red",
+            icon: <Code2 className="w-10 h-10" />
+          }
+        ].map((game, idx) => (
+          <div 
+            key={idx}
+            className={`relative border-4 border-black overflow-hidden group cursor-pointer transition-all duration-500 hover:scale-105 ${
+              game.color === 'red' ? 'bg-white hover:bg-red-600' :
+              game.color === 'blue' ? 'bg-white hover:bg-blue-600' :
+              'bg-white hover:bg-yellow-400'
+            }`}
+            onMouseEnter={() => setHoveredCard(`game${idx}`)}
+            onMouseLeave={() => setHoveredCard(null)}
+          >
+            {/* Floating shapes */}
+            <div className={`absolute top-4 right-4 w-20 h-20 border-4 border-black transition-all duration-700 ${
+              hoveredCard === `game${idx}` ? 'rotate-180 opacity-30' : 'rotate-45 opacity-10'
+            }`}></div>
+            <Circle 
+              className={`absolute bottom-4 left-4 w-16 h-16 transition-all duration-700 ${
+                hoveredCard === `game${idx}` ? 'rotate-90 opacity-40' : 'opacity-10'
+              }`}
+              strokeWidth={3}
+            />
+            
+            <div className="p-8 relative z-10">
+              <div className={`mb-4 transition-all duration-500 ${
+                hoveredCard === `game${idx}` ? 'text-white scale-110' : game.color === 'yellow' ? 'text-black' : `text-${game.color}-600`
+              }`}>
+                {game.icon}
+              </div>
+              <h3 className={`text-2xl font-black mb-4 transition-colors duration-300 ${
+                hoveredCard === `game${idx}` ? 'text-white' : 'text-black'
+              }`}>
+                {game.title}
+              </h3>
+              <p className={`transition-colors duration-300 ${
+                hoveredCard === `game${idx}` ? 'text-white' : 'text-gray-700'
+              }`}>
+                {game.desc}
+              </p>
+              <div className="mt-6 flex gap-4">
+                <button className={`px-4 py-2 border-2 border-black font-bold transition-all duration-300 ${
+                  hoveredCard === `game${idx}` ? 'bg-white text-black' : 'bg-black text-white hover:bg-white hover:text-black'
+                }`}>
+                  GitHub
+                </button>
+                <button className={`px-4 py-2 border-2 border-black font-bold transition-all duration-300 ${
+                  hoveredCard === `game${idx}` ? 'bg-white text-black' : 'bg-black text-white hover:bg-white hover:text-black'
+                }`}>
+                  Play Demo
+                </button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Art Section - L'Estetica */}
+  <section className="py-20 px-4 md:px-8 bg-white relative">
+    <div className="absolute top-0 left-0 w-full h-4 bg-gradient-to-r from-red-600 via-yellow-400 to-blue-600"></div>
+    
+    <div className="max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-0 border-4 border-black mb-12">
+        <div className="bg-red-600 p-12 border-b-4 md:border-b-0 md:border-r-4 border-black relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-40 h-40 bg-yellow-400 opacity-30 rotate-12"></div>
+          <Circle className="absolute bottom-0 left-0 w-32 h-32 text-white opacity-20" strokeWidth={6} />
+          <h2 className="text-4xl md:text-6xl font-black text-white relative z-10">
+            DIGITAL ART
+          </h2>
+          <p className="text-white text-xl mt-4 font-light relative z-10">La geometria dell'espressione</p>
+        </div>
+        <div className="bg-yellow-400 p-12 flex items-center justify-center relative overflow-hidden">
+          <Palette className="w-32 h-32 text-black opacity-20 absolute" />
+          <div className="relative z-10 text-center">
+            <p className="text-2xl font-black text-black">ABSTRACT</p>
+            <p className="text-2xl font-black text-black">GEOMETRIC</p>
+            <p className="text-2xl font-black text-black">BAUHAUS</p>
+          </div>
+        </div>
+      </div>
+
+      {/* Art Gallery Grid - Mondrian Style */}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-0 border-4 border-black">
+        {[...Array(12)].map((_, idx) => (
+          <div 
+            key={idx}
+            className={`aspect-square border-2 border-black relative overflow-hidden cursor-pointer group transition-all duration-500 hover:scale-95 ${
+              idx % 5 === 0 ? 'bg-red-600' :
+              idx % 5 === 1 ? 'bg-blue-600' :
+              idx % 5 === 2 ? 'bg-yellow-400' :
+              idx % 5 === 3 ? 'bg-white' :
+              'bg-black'
+            }`}
+          >
+            {/* Geometric overlay */}
+            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              {idx % 3 === 0 && <Square className="w-16 h-16 text-white rotate-45" strokeWidth={4} />}
+              {idx % 3 === 1 && <Circle className="w-16 h-16 text-white" strokeWidth={4} />}
+              {idx % 3 === 2 && <Triangle className="w-16 h-16 text-white" strokeWidth={4} />}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Contact Section */}
+  <section className="py-20 px-4 md:px-8 bg-black text-white relative overflow-hidden">
+    <div className="absolute top-10 right-10 w-64 h-64 border-8 border-red-600 rotate-12 opacity-10"></div>
+    <Circle className="absolute bottom-10 left-10 w-80 h-80 text-yellow-400 opacity-5" strokeWidth={6} />
+    
+    <div className="max-w-4xl mx-auto text-center relative z-10">
+      <h2 className="text-4xl md:text-6xl font-black mb-8">LET'S CONNECT</h2>
+      <p className="text-xl mb-12 text-gray-400">Qualità, creatività, innovazione. Parliamone.</p>
+      
+      <div className="flex flex-wrap justify-center gap-6 mb-12">
+        <a 
+          href="mailto:contact@example.com" 
+          className="flex items-center gap-2 px-8 py-4 bg-red-600 hover:bg-white hover:text-black border-2 border-white font-bold transition-all duration-300 hover:scale-110"
+        >
+          <Mail className="w-6 h-6" />
+          EMAIL
+        </a>
+        <a 
+          href="https://linkedin.com" 
+          className="flex items-center gap-2 px-8 py-4 bg-blue-600 hover:bg-white hover:text-black border-2 border-white font-bold transition-all duration-300 hover:scale-110"
+        >
+          <Linkedin className="w-6 h-6" />
+          LINKEDIN
+        </a>
+        <a 
+          href="https://github.com" 
+          className="flex items-center gap-2 px-8 py-4 bg-yellow-400 text-black hover:bg-white border-2 border-white font-bold transition-all duration-300 hover:scale-110"
+        >
+          <Github className="w-6 h-6" />
+          GITHUB
+        </a>
+      </div>
+
+      <div className="pt-8 border-t-2 border-gray-800">
+        <p className="text-gray-500">© 2025 - Precision × Innovation × Aesthetics</p>
+      </div>
+    </div>
+  </section>
+</div>
+```
+
+);
+};
+
+export default LandingPage;
